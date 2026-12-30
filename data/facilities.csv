@@ -1,0 +1,29 @@
+name,type,lat,lon,ambulances,icu_ambulances,fire_trucks,police_vehicles
+American Hospital,hospital,16.504909,80.630852,1,1,0,0
+Chikitsa General Hospital,hospital,16.54787,80.654236,1,1,0,0
+Andhra Hospitals #1,hospital,16.511058,80.629698,1,1,0,0
+Nagarjuna Hospital Ltd,hospital,16.48724,80.684237,1,1,0,0
+Trust Hospital,hospital,16.500841,80.65401,1,1,0,0
+Emergency Vijaya Hospitals,hospital,16.492333,80.666151,1,1,0,0
+Time Hospitals Pvt Ltd,hospital,16.487786,80.677492,1,1,0,0
+Andhra Hospitals #2,hospital,16.536288,80.584688,1,1,0,0
+Apollo Hospitals,hospital,16.52711,80.619441,1,1,0,0
+Swasta Hospital,hospital,16.55702,80.64801,1,1,0,0
+Smile Multi Speciality Hospital,hospital,16.540192,80.639855,1,1,0,0
+Kanuru Hospitals,hospital,16.486013,80.685711,1,1,0,0
+Capital Hospitals,hospital,16.477515,80.701546,1,1,0,0
+Best Hospital,hospital,16.520633,80.691812,1,1,0,0
+Vijayawada city Police,police,16.503719,80.636845,0,0,0,2
+"Police Station, Krishna Lanka",police,16.509483,80.619052,0,0,0,2
+Global Multi Speciality Hospital,hospital,16.511182,80.618683,1,1,0,0
+Kothapeta Police station,police,16.526397,80.611012,0,0,0,2
+Agni Mapaka Kendram (Fire Station),fire_station,16.5037,80.674089,0,0,3,0
+Ajit Singh Nagar Police Station,police,16.536048,80.629036,0,0,0,2
+Government General Hospital #1,hospital,16.513096,80.618789,1,1,0,0
+Sentini Hospitals Pvt Ltd,hospital,16.509784,80.664707,1,1,0,0
+SN Puram Police Station,police,16.524089,80.631698,0,0,0,2
+Ayush Hospital,hospital,16.517574,80.675161,1,1,0,0
+Dr Ramesh Super Speciality Hospital,hospital,16.505794,80.660074,1,1,0,0
+Government General Hospital #2,hospital,16.516718,80.669641,1,1,0,0
+Tadepalli Police station,police,16.481534,80.603554,0,0,0,2
+Police Control Room,police,16.511102,80.618099,0,0,0,2

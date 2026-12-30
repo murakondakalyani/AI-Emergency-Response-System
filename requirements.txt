@@ -1,0 +1,10 @@
+folium==1.1.0
+geopy==2.5.0
+joblib==1.6.0
+networkx==3.7
+numpy==2.6.0
+pandas==3.1.2
+scikit-learn==1.10.0
+scipy==1.18.1
+streamlit==1.69.0
+streamlit-folium==0.29.0

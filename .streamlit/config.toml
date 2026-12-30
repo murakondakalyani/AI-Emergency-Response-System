@@ -1,0 +1,8 @@
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#d62728"
+
+[server]
+showEmailPrompt = false
