@@ -5,6 +5,8 @@ severity, picks the fastest free vehicle and shows its route on a map.
 
 **This is a simulation. It does not contact any real service. In a real emergency, call 112.**
 
+**Live app:** https://murakondakalyani-ai-emergency-response-system-app-u3n2lb.streamlit.app/
+
 ## Run it
 
 Double-click `run.bat`, then open http://localhost:8501 if the browser does not open by itself.
